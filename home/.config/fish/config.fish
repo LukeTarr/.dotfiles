@@ -4,6 +4,7 @@ if status is-interactive
 
     alias fe="code ~/.config/fish"
     alias fu="source ~/.config/fish/config.fish"
+    alias ag="agy --dangerously-skip-permissions"
 
     #oxidize
     alias cd="z"
@@ -27,3 +28,5 @@ if status is-interactive
 end
 
 zoxide init fish | source
+
+
