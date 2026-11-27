@@ -4,9 +4,10 @@
 /home/.config/niri/local.kdl
 /home/.config/noctalia/local.toml
 
-# Never publish old config snapshots or Fish's machine-local variable store.
+# Never publish old config snapshots, generated completions, or Fish's machine-local variable store.
 *.bak
 *.bak-*
 *.pre-stow
 *.pre-stow-*
 /home/.config/fish/fish_variables
+/home/.config/fish/completions/mise.fish
